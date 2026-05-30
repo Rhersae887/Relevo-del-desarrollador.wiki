@@ -6,6 +6,6 @@ Esta aplicación permite gestionar alumnos y profesores a partir de archivos CSV
 
 En esta Wiki encontrarás información sobre:
 
-- [[Instalación]]
+- [[Instalacion]]
 - [[Uso]]
 - [[Preguntas frecuentes]]
